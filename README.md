@@ -39,3 +39,8 @@ End-to-end Data Analytics project analyzing **54,966** cleaned hospital patient 
 1. Run `healthcare_analysis.ipynb` with `healthcare_dataset.csv` in the same folder to regenerate `cleaned_healthcare_data.csv`, the 10 PNG charts, and `Healthcare_Project_Report.pdf`.
 2. Create the `healthcare_db` database in MySQL, insert your local password in the final notebook cell, and run `healthcare_queries.sql`.
 3. Open the `.pbix` file in Power BI Desktop and refresh the connection to view the interactive dashboard.
+
+## Dashboard Preview
+
+![Healthcare Power BI Dashboard](dashboard_preview.png)
+
